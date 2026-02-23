@@ -3,4 +3,4 @@
 Modern and responsive coffee shop website.
 
 ## Live Link
-https://yourgithubusername.github.io/java-buzz/
+https://aptech22.github.io/java-buzz/
